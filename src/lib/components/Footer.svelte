@@ -63,15 +63,15 @@
 						<MapPin size={18} class="c-icon" />
 						<div>
 							<strong>Chamber Location</strong>
-							<p>Near Patna High Court, Bailey Road / Collectorate, Patna, Bihar — 800001</p>
+							<p><a href="https://share.google/wIY9FUxdrg3raf9Lx" target="_blank" rel="noopener noreferrer">Patna High Court Vicinity, Patna, Bihar — 800001 (View Pinned Location ↗)</a></p>
 						</div>
 					</div>
 
 					<div class="c-item">
 						<Phone size={18} class="c-icon" />
 						<div>
-							<strong>Direct Telephone</strong>
-							<p><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></p>
+							<strong>Direct Telephone / WhatsApp</strong>
+							<p><a href="tel:+917543034594">+91 7543034594</a></p>
 						</div>
 					</div>
 
@@ -79,7 +79,7 @@
 						<Mail size={18} class="c-icon" />
 						<div>
 							<strong>Chamber Email</strong>
-							<p><a href="mailto:your@email.com">your@email.com</a></p>
+							<p><a href="mailto:sakshamanand20@gmail.com">sakshamanand20@gmail.com</a></p>
 						</div>
 					</div>
 				</div>

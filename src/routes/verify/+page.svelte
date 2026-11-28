@@ -44,15 +44,15 @@
 			</div>
 			<div class="id-row">
 				<span class="id-label">Official Phone:</span>
-				<span class="id-val font-bold"><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></span>
+				<span class="id-val font-bold"><a href="tel:+917543034594">+91 7543034594</a></span>
 			</div>
 			<div class="id-row">
 				<span class="id-label">Official Email:</span>
-				<span class="id-val font-bold"><a href="mailto:your@email.com">your@email.com</a></span>
+				<span class="id-val font-bold"><a href="mailto:sakshamanand20@gmail.com">sakshamanand20@gmail.com</a></span>
 			</div>
 			<div class="id-row">
 				<span class="id-label">Chamber Location:</span>
-				<span class="id-val">Patna High Court & Civil Court vicinity, Patna, Bihar — 800001</span>
+				<span class="id-val"><a href="https://share.google/wIY9FUxdrg3raf9Lx" target="_blank" rel="noopener noreferrer">Patna High Court Vicinity, Patna, Bihar — 800001 (Google Pinned ↗)</a></span>
 			</div>
 			<div class="id-row">
 				<span class="id-label">Standard Consultation Fee:</span>
@@ -84,7 +84,7 @@
 				<AlertTriangle size={18} class="rule-icon" />
 				<div>
 					<strong>Verify Unsolicited WhatsApp/Telegram Calls</strong>
-					<p>If you receive a message alleging an arrest warrant, bail settlement, or court fine demanding money, verify immediately with our published phone number (+91 XXXXX XXXXX) before remitting any funds.</p>
+					<p>If you receive a message alleging an arrest warrant, bail settlement, or court fine demanding money, verify immediately with our published phone number (+91 7543034594) before remitting any funds.</p>
 				</div>
 			</div>
 

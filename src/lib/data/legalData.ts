@@ -316,7 +316,7 @@ export const FAQ_LIST: FAQItem[] = [
 	{
 		category: 'Ethics & Safety',
 		q: 'How can I verify that communication or payment requests are genuine?',
-		a: 'Always verify through our official phone (+91 XXXXX XXXXX) and email (your@email.com) listed on this website. Our office never asks for passwords, debit card PINs, OTPs, or suspicious urgent UPI transfers.'
+		a: 'Always verify through our official phone (+91 7543034594) and email (sakshamanand20@gmail.com) listed on this website. Our office never asks for passwords, debit card PINs, OTPs, or suspicious urgent UPI transfers.'
 	}
 ];
 

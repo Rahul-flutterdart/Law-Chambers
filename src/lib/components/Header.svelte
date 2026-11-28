@@ -110,9 +110,9 @@
 						<Calendar size={18} />
 						<span>Book Consultation (₹1,000)</span>
 					</a>
-					<a href="tel:+91XXXXXXXXXX" class="btn btn-navy" style="width: 100%;">
+					<a href="tel:+917543034594" class="btn btn-navy" style="width: 100%;">
 						<Phone size={18} />
-						<span>Call Chamber (+91 XXXXX XXXXX)</span>
+						<span>Call Chamber (+91 7543034594)</span>
 					</a>
 				</div>
 			</div>

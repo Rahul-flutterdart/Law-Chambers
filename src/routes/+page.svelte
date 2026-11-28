@@ -33,6 +33,8 @@
 		BookOpen
 	};
 
+	let photoLoaded = $state(false);
+
 	const quickStats = [
 		{ val: '10+', label: 'Core Practice Areas', sub: 'Comprehensive Legal Coverage' },
 		{ val: '02', label: 'Tier Jurisdiction', sub: 'Patna High Court & District' },
@@ -115,7 +117,17 @@
 			<div class="profile-card">
 				<div class="profile-avatar-wrap">
 					<div class="profile-avatar">
-						<span class="avatar-monogram font-heading">SA</span>
+						<img
+							src="/images/saksham-anand.jpg"
+							alt="Advocate Saksham Anand"
+							class="profile-img"
+							class:hidden={!photoLoaded}
+							onload={() => (photoLoaded = true)}
+							onerror={() => (photoLoaded = false)}
+						/>
+						{#if !photoLoaded}
+							<span class="avatar-monogram font-heading">SA</span>
+						{/if}
 					</div>
 					<div class="court-seal">
 						<Scale size={18} />
@@ -439,6 +451,18 @@
 		align-items: center;
 		justify-content: center;
 		box-shadow: 0 10px 25px rgba(0, 0, 0, 0.4);
+		overflow: hidden;
+	}
+
+	.profile-img {
+		width: 100%;
+		height: 100%;
+		object-fit: cover;
+		border-radius: 50%;
+	}
+
+	.profile-img.hidden {
+		display: none;
 	}
 
 	.avatar-monogram {

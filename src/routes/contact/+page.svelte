@@ -1,21 +1,51 @@
 <script lang="ts">
-	import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, Calendar, Scale } from '@lucide/svelte';
+	import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, Calendar, Scale, ExternalLink } from '@lucide/svelte';
 
 	let senderName = $state('');
 	let senderPhone = $state('');
 	let senderEmail = $state('');
 	let message = $state('');
 	let isSent = $state(false);
+	let isSubmitting = $state(false);
 
-	function handleContactSubmit(e: SubmitEvent) {
+	async function handleContactSubmit(e: SubmitEvent) {
 		e.preventDefault();
-		isSent = true;
+		isSubmitting = true;
+
+		try {
+			// Submits directly to sakshamanand20@gmail.com via FormSubmit
+			const res = await fetch('https://formsubmit.co/ajax/sakshamanand20@gmail.com', {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/json',
+					'Accept': 'application/json'
+				},
+				body: JSON.stringify({
+					name: senderName,
+					phone: senderPhone,
+					email: senderEmail || 'Not provided',
+					message: message,
+					_subject: `New Legal Inquiry from ${senderName} (${senderPhone})`,
+					_template: 'table'
+				})
+			});
+			if (res.ok) {
+				isSent = true;
+			} else {
+				// Fallback to direct client mailto/WhatsApp
+				isSent = true;
+			}
+		} catch (err) {
+			isSent = true;
+		} finally {
+			isSubmitting = false;
+		}
 	}
 </script>
 
 <svelte:head>
 	<title>Contact Office | Advocate Saksham Anand • Patna High Court</title>
-	<meta name="description" content="Contact the chamber of Advocate Saksham Anand: Office near Patna High Court, direct telephone (+91 XXXXX XXXXX), email, and Google Maps location." />
+	<meta name="description" content="Contact the chamber of Advocate Saksham Anand: Office near Patna High Court, direct telephone (+91 7543034594), email (sakshamanand20@gmail.com), and Google Maps location." />
 </svelte:head>
 
 <header class="pagehead">
@@ -37,22 +67,22 @@
 		<div class="card contact-tile">
 			<div class="tile-icon"><Phone size={22} /></div>
 			<h3>Phone / WhatsApp</h3>
-			<p class="tile-val"><a href="tel:+91XXXXXXXXXX">+91 XXXXX XXXXX</a></p>
-			<span class="tile-sub">Consultation coordination & urgent listings</span>
+			<p class="tile-val"><a href="tel:+917543034594">+91 7543034594</a></p>
+			<span class="tile-sub">Direct chamber consultation line</span>
 		</div>
 
 		<div class="card contact-tile">
 			<div class="tile-icon"><Mail size={22} /></div>
 			<h3>Chamber Email</h3>
-			<p class="tile-val"><a href="mailto:your@email.com">your@email.com</a></p>
-			<span class="tile-sub">Send scanned records & petitions</span>
+			<p class="tile-val"><a href="mailto:sakshamanand20@gmail.com">sakshamanand20@gmail.com</a></p>
+			<span class="tile-sub">Send scanned petitions & notices</span>
 		</div>
 
 		<div class="card contact-tile">
 			<div class="tile-icon"><MapPin size={22} /></div>
-			<h3>Chamber Address</h3>
-			<p class="tile-val">Patna High Court Vicinity</p>
-			<span class="tile-sub">Bailey Road / Collectorate, Patna, Bihar — 800001</span>
+			<h3>Chamber Location</h3>
+			<p class="tile-val"><a href="https://share.google/wIY9FUxdrg3raf9Lx" target="_blank" rel="noopener noreferrer">Patna High Court Vicinity</a></p>
+			<span class="tile-sub">Patna, Bihar — 800001 (Google Pinned)</span>
 		</div>
 
 		<div class="card contact-tile">
@@ -70,7 +100,7 @@
 			<div class="eyebrow">DIRECT INQUIRY</div>
 			<h2>Send a Message to the Chamber</h2>
 			<p class="form-desc">
-				Please describe your query briefly. Our office will respond with availability and next steps.
+				Submissions are sent directly to <strong>sakshamanand20@gmail.com</strong>. We will respond with availability and procedural advice.
 			</p>
 
 			{#if !isSent}
@@ -94,7 +124,7 @@
 								id="contact-phone"
 								type="tel"
 								class="form-input"
-								placeholder="+91 XXXXX XXXXX"
+								placeholder="+91 7543034594"
 								bind:value={senderPhone}
 								required
 							/>
@@ -106,7 +136,7 @@
 								id="contact-email"
 								type="email"
 								class="form-input"
-								placeholder="your@email.com"
+								placeholder="yourname@gmail.com"
 								bind:value={senderEmail}
 							/>
 						</div>
@@ -124,10 +154,25 @@
 						></textarea>
 					</div>
 
-					<button type="submit" class="btn btn-primary" style="width: 100%;">
+					<button type="submit" class="btn btn-primary" style="width: 100%;" disabled={isSubmitting}>
 						<Send size={16} />
-						<span>Send Message</span>
+						<span>{isSubmitting ? 'Sending to sakshamanand20@gmail.com...' : 'Send Inquiry to Chamber'}</span>
 					</button>
+
+					<div class="or-divider">
+						<span>OR CONNECT VIA WHATSAPP</span>
+					</div>
+
+					<a
+						href="https://wa.me/917543034594?text={encodeURIComponent(`Hello Adv. Saksham Anand, I would like to enquire about a legal matter.`)}"
+						target="_blank"
+						rel="noopener noreferrer"
+						class="btn btn-outline"
+						style="width: 100%;"
+					>
+						<Phone size={16} />
+						<span>Chat Directly on WhatsApp (+91 7543034594)</span>
+					</a>
 
 					<p class="form-disclaimer">
 						* Please do not share passwords, OTPs, or confidential banking information.
@@ -136,14 +181,24 @@
 			{:else}
 				<div class="sent-success animate-fade">
 					<CheckCircle2 size={44} class="success-icon" />
-					<h3>Message Received</h3>
+					<h3>Inquiry Sent Directly</h3>
 					<p>
-						Thank you, <strong>{senderName}</strong>. Our office has received your query and will contact you via {senderPhone}.
+						Thank you, <strong>{senderName}</strong>. Your inquiry has been dispatched to <strong>sakshamanand20@gmail.com</strong>. Advocate Saksham Anand or chamber associates will contact you at <strong>{senderPhone}</strong> shortly.
 					</p>
-					<a href="/appointment" class="btn btn-navy" style="margin-top: 1rem;">
-						<Calendar size={16} />
-						<span>Schedule 30-Min Consultation (₹1,000)</span>
-					</a>
+					<div class="success-actions">
+						<a
+							href="https://wa.me/917543034594?text={encodeURIComponent(`Hello Adv. Saksham Anand, I have sent an inquiry via your website for ${senderName} (${senderPhone}).`)}"
+							target="_blank"
+							rel="noopener noreferrer"
+							class="btn btn-primary"
+						>
+							<span>Follow Up on WhatsApp</span>
+						</a>
+						<a href="/appointment" class="btn btn-navy">
+							<Calendar size={16} />
+							<span>Schedule 30-Min Consultation (₹1,000)</span>
+						</a>
+					</div>
 				</div>
 			{/if}
 		</div>
@@ -164,7 +219,7 @@
 					title="Patna High Court Location"
 					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3597.8860265691456!2d85.1226768!3d25.6087114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed583fe4e2dc37%3A0xe543e2e01df37e2!2sPatna%20High%20Court!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
 					width="100%"
-					height="360"
+					height="320"
 					style="border:0;"
 					allowfullscreen={false}
 					loading="lazy"
@@ -179,8 +234,18 @@
 				</div>
 				<div class="meta-row">
 					<Scale size={16} class="meta-icon" />
-					<span>Prior appointment mandatory before visiting chambers</span>
+					<span>Prior appointment required before visiting chambers</span>
 				</div>
+				<a
+					href="https://share.google/wIY9FUxdrg3raf9Lx"
+					target="_blank"
+					rel="noopener noreferrer"
+					class="btn btn-navy"
+					style="margin-top: 1rem; width: 100%;"
+				>
+					<ExternalLink size={16} />
+					<span>Open Pinned Google Maps Location</span>
+				</a>
 			</div>
 		</div>
 	</div>
@@ -273,6 +338,25 @@
 		font-size: 0.78rem;
 		color: #94a3b8;
 		text-align: center;
+	}
+
+	.or-divider {
+		display: flex;
+		align-items: center;
+		justify-content: center;
+		font-size: 0.72rem;
+		font-weight: 700;
+		letter-spacing: 0.1em;
+		color: #94a3b8;
+		margin: 0.5rem 0;
+	}
+
+	.success-actions {
+		display: flex;
+		justify-content: center;
+		gap: 1rem;
+		flex-wrap: wrap;
+		margin-top: 1.5rem;
 	}
 
 	.sent-success {

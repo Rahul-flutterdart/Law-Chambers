@@ -36,19 +36,17 @@
 		const [startTimeStr, endTimeStr] = selectedSlot.split(' - ');
 		const eventTitle = encodeURIComponent(`Legal Consultation: ${fullName || 'Client'} & Adv. Saksham Anand`);
 		const details = encodeURIComponent(
-			`Matter: ${matter}\nClient: ${fullName}\nPhone: ${phone}\nEmail: ${email}\nMode: ${mode.toUpperCase()}\nConsultation Fee: ₹1,000 (30 mins)\nNotes: ${caseNotes}`
+			`Matter: ${matter}\nClient: ${fullName}\nPhone: ${phone}\nEmail: ${email}\nMode: ${mode.toUpperCase()}\nConsultation Fee: ₹1,000 (30 mins)\nNotes: ${caseNotes}\nChamber Email: sakshamanand20@gmail.com\nChamber Phone: +91 7543034594`
 		);
 		const location = encodeURIComponent(
 			mode === 'chamber'
-				? 'Chamber of Adv. Saksham Anand, Patna High Court / Collectorate, Patna'
+				? 'Chamber of Adv. Saksham Anand, Patna High Court Vicinity (https://share.google/wIY9FUxdrg3raf9Lx)'
 				: mode === 'meet'
 				? 'Google Meet Video Call'
-				: 'Telephonic Consultation'
+				: 'Telephonic Consultation (+91 7543034594)'
 		);
 
-		// Format dates for Google Calendar (YYYYMMDDTHHmmSSZ)
-		const cleanDate = selectedDate.replace(/-/g, '');
-		return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${eventTitle}&details=${details}&location=${location}`;
+		return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${eventTitle}&details=${details}&location=${location}&add=sakshamanand20@gmail.com`;
 	}
 
 	function handleSubmit(e: SubmitEvent) {
@@ -197,7 +195,7 @@ END:VCALENDAR`;
 						id="phone-input"
 						type="tel"
 						class="form-input"
-						placeholder="+91 XXXXX XXXXX"
+						placeholder="+91 7543034594"
 						bind:value={phone}
 						required
 					/>
@@ -210,7 +208,7 @@ END:VCALENDAR`;
 					id="email-input"
 					type="email"
 					class="form-input"
-					placeholder="your@email.com"
+					placeholder="yourname@gmail.com"
 					bind:value={email}
 					required
 				/>
@@ -309,7 +307,7 @@ END:VCALENDAR`;
 				</p>
 				<div class="action-links">
 					<a
-						href="https://wa.me/91XXXXXXXXXX?text={encodeURIComponent(`Hello Adv. Saksham Anand, I have booked a 30-min consultation (Ref: ${bookingRef}) for ${matter} on ${selectedDate} at ${selectedSlot}.`)}"
+						href="https://wa.me/917543034594?text={encodeURIComponent(`Hello Adv. Saksham Anand, I have booked a 30-min consultation (Ref: ${bookingRef}) for ${matter} on ${selectedDate} at ${selectedSlot}.`)}"
 						target="_blank"
 						rel="noopener noreferrer"
 						class="btn btn-outline"
