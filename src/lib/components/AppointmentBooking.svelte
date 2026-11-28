@@ -11,6 +11,7 @@
 	let caseNotes = $state('');
 
 	let isSubmitted = $state(false);
+	let isSubmitting = $state(false);
 	let bookingRef = $state('');
 	let calendarUrl = $state('');
 
@@ -49,12 +50,41 @@
 		return `https://calendar.google.com/calendar/render?action=TEMPLATE&text=${eventTitle}&details=${details}&location=${location}&add=sakshamanand20@gmail.com`;
 	}
 
-	function handleSubmit(e: SubmitEvent) {
+	async function handleSubmit(e: SubmitEvent) {
 		e.preventDefault();
+		isSubmitting = true;
 		const randomNum = Math.floor(1000 + Math.random() * 9000);
 		bookingRef = `SA-26-${randomNum}`;
 		calendarUrl = generateGoogleCalendarLink();
-		isSubmitted = true;
+
+		try {
+			await fetch('https://formsubmit.co/ajax/sakshamanand20@gmail.com', {
+				method: 'POST',
+				headers: {
+					'Content-Type': 'application/json',
+					'Accept': 'application/json'
+				},
+				body: JSON.stringify({
+					_subject: `New Consultation Booking: ${fullName} (${selectedDate} - ${selectedSlot})`,
+					booking_reference: bookingRef,
+					client_name: fullName,
+					client_phone: phone,
+					client_email: email,
+					consultation_mode: mode.toUpperCase(),
+					matter_category: matter,
+					appointment_date: selectedDate,
+					time_slot: selectedSlot,
+					consultation_fee: '₹1,000 / 30 mins',
+					case_notes: caseNotes,
+					_template: 'table'
+				})
+			});
+		} catch (err) {
+			console.error('Email dispatch notice:', err);
+		} finally {
+			isSubmitting = false;
+			isSubmitted = true;
+		}
 	}
 
 	function handleReset() {
@@ -237,8 +267,8 @@ END:VCALENDAR`;
 				</div>
 			</div>
 
-			<button type="submit" class="btn btn-primary submit-btn">
-				<span>Submit & Lock Appointment Slot</span>
+			<button type="submit" class="btn btn-primary submit-btn" disabled={isSubmitting}>
+				<span>{isSubmitting ? 'Sending Request to Chamber...' : 'Submit & Lock Appointment Slot'}</span>
 				<ArrowRight size={18} />
 			</button>
 		</form>
