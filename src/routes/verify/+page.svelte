@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import { ShieldCheck, ShieldAlert, Phone, Mail, Scale, CheckCircle2, AlertTriangle, ArrowRight } from '@lucide/svelte';
 </script>
 
@@ -103,7 +104,7 @@
 		<p style="color: #64748b; font-size: 0.95rem; margin-bottom: 1rem;">
 			Received a suspicious document or summons claiming our chamber's representation?
 		</p>
-		<a href="/contact" class="btn btn-navy">
+		<a href="{base}/contact" class="btn btn-navy">
 			<Phone size={16} />
 			<span>Contact Office Directly to Verify</span>
 		</a>

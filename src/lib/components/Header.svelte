@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { page } from '$app/state';
+	import { base } from '#lib';
 	import { Scale, Menu, X, Phone, Calendar, ShieldCheck } from '@lucide/svelte';
 
 	let isMobileNavOpen = $state(false);
@@ -13,16 +14,16 @@
 	}
 
 	const navItems = [
-		{ label: 'Home', href: '/' },
-		{ label: 'Practice Areas', href: '/practice' },
-		{ label: 'Service Areas', href: '/service-areas' },
-		{ label: 'Fees', href: '/fees' },
-		{ label: 'FAQ', href: '/faq' },
-		{ label: 'Blogs', href: '/blog' },
-		{ label: 'NRI', href: '/nri' },
-		{ label: 'Verify', href: '/verify' },
-		{ label: 'Extended', href: '/extended' },
-		{ label: 'Contact', href: '/contact' }
+		{ label: 'Home', href: `${base}/` },
+		{ label: 'Practice Areas', href: `${base}/practice` },
+		{ label: 'Service Areas', href: `${base}/service-areas` },
+		{ label: 'Fees', href: `${base}/fees` },
+		{ label: 'FAQ', href: `${base}/faq` },
+		{ label: 'Blogs', href: `${base}/blog` },
+		{ label: 'NRI', href: `${base}/nri` },
+		{ label: 'Verify', href: `${base}/verify` },
+		{ label: 'Extended', href: `${base}/extended` },
+		{ label: 'Contact', href: `${base}/contact` }
 	];
 </script>
 
@@ -37,7 +38,7 @@
 		</div>
 		<div class="utility-right">
 			<span class="utility-tag">By Prior Appointment Only</span>
-			<a href="/verify" class="verify-link">
+			<a href="{base}/verify" class="verify-link">
 				<ShieldCheck size={13} />
 				<span>Official Portal</span>
 			</a>
@@ -48,7 +49,7 @@
 <!-- Main Navigation -->
 <nav class="main-nav">
 	<div class="wrap nav-container">
-		<a href="/" class="brand-logo" onclick={closeNav}>
+		<a href="{base}/" class="brand-logo" onclick={closeNav}>
 			<div class="logo-mark">
 				<Scale size={24} />
 			</div>
@@ -72,7 +73,7 @@
 
 		<!-- Action CTA -->
 		<div class="nav-actions">
-			<a href="/appointment" class="btn btn-primary nav-cta">
+			<a href="{base}/appointment" class="btn btn-primary nav-cta">
 				<Calendar size={16} />
 				<span>Book ₹1,000</span>
 			</a>
@@ -106,7 +107,7 @@
 					</a>
 				{/each}
 				<div class="mobile-cta-wrap">
-					<a href="/appointment" class="btn btn-primary" onclick={closeNav} style="width: 100%;">
+					<a href="{base}/appointment" class="btn btn-primary" onclick={closeNav} style="width: 100%;">
 						<Calendar size={18} />
 						<span>Book Consultation (₹1,000)</span>
 					</a>

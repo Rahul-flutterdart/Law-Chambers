@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import { BookOpen, Calendar, Clock, ArrowRight, X } from '@lucide/svelte';
 	import { BLOG_POSTS } from '#lib/data/legalData';
 	import type { BlogPost } from '#lib/types';
@@ -99,7 +100,7 @@
 					<div class="footer-note">
 						* This article is published for educational/informational awareness and does not substitute for tailored legal advice on your specific matter.
 					</div>
-					<a href="/appointment" class="btn btn-primary" onclick={closePost}>
+					<a href="{base}/appointment" class="btn btn-primary" onclick={closePost}>
 						<span>Discuss Your Matter (₹1,000 / 30m)</span>
 						<ArrowRight size={16} />
 					</a>

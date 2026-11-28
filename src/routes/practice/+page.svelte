@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import {
 		Scale,
 		ShieldAlert,
@@ -119,7 +120,7 @@
 					<div class="ethics-note">
 						<span>* Scope and maintainability of relief depend upon factual record, jurisdiction, limitation, and judicial roster.</span>
 					</div>
-					<a href="/appointment" class="btn btn-navy">
+					<a href="{base}/appointment" class="btn btn-navy">
 						<Calendar size={16} />
 						<span>Schedule 30-Min Consultation (₹1,000)</span>
 					</a>

@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import { HelpCircle, Search, Calendar, ArrowRight } from '@lucide/svelte';
 	import { FAQ_LIST } from '#lib/data/legalData';
 	import type { FAQItem } from '#lib/types';
@@ -101,11 +102,11 @@
 			Book a focused 30-minute consultation (₹1,000) to review your specific legal documents and procedural status.
 		</p>
 		<div class="prompt-buttons">
-			<a href="/appointment" class="btn btn-primary">
+			<a href="{base}/appointment" class="btn btn-primary">
 				<Calendar size={18} />
 				<span>Book 30-Min Consultation</span>
 			</a>
-			<a href="/contact" class="btn btn-navy">
+			<a href="{base}/contact" class="btn btn-navy">
 				<span>Contact Office</span>
 			</a>
 		</div>

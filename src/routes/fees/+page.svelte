@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import { Scale, Clock, FileText, Briefcase, Receipt, ShieldCheck, Calendar, ArrowRight, CheckCircle2 } from '@lucide/svelte';
 </script>
 
@@ -51,7 +52,7 @@
 					<span class="rate-prefix">Flat Fee</span>
 					<div class="rate-amount font-heading">₹1,000</div>
 					<span class="rate-duration">FOR EVERY 30 MINUTES</span>
-					<a href="/appointment" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">
+					<a href="{base}/appointment" class="btn btn-primary" style="width: 100%; margin-top: 1.5rem;">
 						<Calendar size={18} />
 						<span>Reserve 30-Min Slot</span>
 					</a>

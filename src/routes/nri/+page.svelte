@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import { Globe, Video, FileSearch, ShieldCheck, Calendar, ArrowRight, CheckCircle2 } from '@lucide/svelte';
 </script>
 
@@ -43,7 +44,7 @@
 					Book a direct 30-minute video session over Google Meet to review revenue records, FIRs, or family disputes.
 				</p>
 				<div class="nri-fee-tag">Flat ₹1,000 / 30 Min</div>
-				<a href="/appointment" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
+				<a href="{base}/appointment" class="btn btn-primary" style="width: 100%; margin-top: 1rem;">
 					<Calendar size={16} />
 					<span>Book Google Meet Consult</span>
 				</a>

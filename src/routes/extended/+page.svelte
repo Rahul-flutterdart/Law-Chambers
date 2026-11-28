@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import { Layers, Calendar, ArrowRight, CheckCircle2 } from '@lucide/svelte';
 	import { EXTENDED_SERVICES } from '#lib/data/legalData';
 </script>
@@ -47,7 +48,7 @@
 
 				<div class="ext-footer">
 					<span class="ext-rate-note">Consultation: ₹1,000 / 30 Min</span>
-					<a href="/appointment" class="btn btn-navy">
+					<a href="{base}/appointment" class="btn btn-navy">
 						<Calendar size={16} />
 						<span>Consult on This Matter</span>
 					</a>

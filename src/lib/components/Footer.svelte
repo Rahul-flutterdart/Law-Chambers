@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import { Scale, Phone, Mail, MapPin, ShieldCheck, ArrowRight } from '@lucide/svelte';
 	import VisitorCounter from './VisitorCounter.svelte';
 </script>
@@ -31,13 +32,13 @@
 			<div class="col-links">
 				<h4 class="col-title font-heading">Core Practice</h4>
 				<ul class="link-list">
-					<li><a href="/practice#criminal">Criminal Defence & Bail</a></li>
-					<li><a href="/practice#family">Divorce & Matrimonial</a></li>
-					<li><a href="/practice#property">Property & Land Partition</a></li>
-					<li><a href="/practice#service">Service Writs & High Court</a></li>
-					<li><a href="/practice#cyber">Cyber Crime & Account Freezes</a></li>
-					<li><a href="/practice#drafting">Legal Drafting & Opinions</a></li>
-					<li><a href="/practice#consumer">Consumer & RERA Disputes</a></li>
+					<li><a href="{base}/practice#criminal">Criminal Defence & Bail</a></li>
+					<li><a href="{base}/practice#family">Divorce & Matrimonial</a></li>
+					<li><a href="{base}/practice#property">Property & Land Partition</a></li>
+					<li><a href="{base}/practice#service">Service Writs & High Court</a></li>
+					<li><a href="{base}/practice#cyber">Cyber Crime & Account Freezes</a></li>
+					<li><a href="{base}/practice#drafting">Legal Drafting & Opinions</a></li>
+					<li><a href="{base}/practice#consumer">Consumer & RERA Disputes</a></li>
 				</ul>
 			</div>
 
@@ -45,13 +46,13 @@
 			<div class="col-links">
 				<h4 class="col-title font-heading">Information</h4>
 				<ul class="link-list">
-					<li><a href="/service-areas">Service Areas (Bihar & Patna)</a></li>
-					<li><a href="/fees">Professional Fees (₹1,000 / 30m)</a></li>
-					<li><a href="/faq">Frequently Asked Questions</a></li>
-					<li><a href="/blog">Legal Insights & Articles</a></li>
-					<li><a href="/nri">NRI & Outstation Assistance</a></li>
-					<li><a href="/extended">Extended Legal Services</a></li>
-					<li><a href="/verify">Fraud Verification & Identity</a></li>
+					<li><a href="{base}/service-areas">Service Areas (Bihar & Patna)</a></li>
+					<li><a href="{base}/fees">Professional Fees (₹1,000 / 30m)</a></li>
+					<li><a href="{base}/faq">Frequently Asked Questions</a></li>
+					<li><a href="{base}/blog">Legal Insights & Articles</a></li>
+					<li><a href="{base}/nri">NRI & Outstation Assistance</a></li>
+					<li><a href="{base}/extended">Extended Legal Services</a></li>
+					<li><a href="{base}/verify">Fraud Verification & Identity</a></li>
 				</ul>
 			</div>
 
@@ -86,7 +87,7 @@
 
 				<div class="cta-box">
 					<span class="cta-note">Consultation Fee: Flat ₹1,000 per 30 minutes</span>
-					<a href="/appointment" class="btn btn-primary" style="width: 100%; margin-top: 0.6rem;">
+					<a href="{base}/appointment" class="btn btn-primary" style="width: 100%; margin-top: 0.6rem;">
 						<span>Book Consultation</span>
 						<ArrowRight size={16} />
 					</a>
@@ -113,7 +114,7 @@
 				<span>•</span>
 				<span>Bihar Bar Council</span>
 				<span>•</span>
-				<a href="/verify" style="color: var(--gold-400); text-decoration: none;">Verify Official Identity</a>
+				<a href="{base}/verify" style="color: var(--gold-400); text-decoration: none;">Verify Official Identity</a>
 			</div>
 		</div>
 	</div>

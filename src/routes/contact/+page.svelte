@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import { MapPin, Phone, Mail, Clock, Send, CheckCircle2, Calendar, Scale, ExternalLink } from '@lucide/svelte';
 
 	let senderName = $state('');
@@ -194,7 +195,7 @@
 						>
 							<span>Follow Up on WhatsApp</span>
 						</a>
-						<a href="/appointment" class="btn btn-navy">
+						<a href="{base}/appointment" class="btn btn-navy">
 							<Calendar size={16} />
 							<span>Schedule 30-Min Consultation (₹1,000)</span>
 						</a>

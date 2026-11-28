@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import {
 		Scale,
 		ShieldAlert,
@@ -97,11 +98,11 @@
 			</div>
 
 			<div class="hero-cta-group">
-				<a href="/appointment" class="btn btn-primary">
+				<a href="{base}/appointment" class="btn btn-primary">
 					<Calendar size={18} />
 					<span>Book Consultation (₹1,000 / 30m)</span>
 				</a>
-				<a href="/contact" class="btn btn-outline-light">
+				<a href="{base}/contact" class="btn btn-outline-light">
 					<span>Contact Chamber</span>
 					<ArrowRight size={16} />
 				</a>
@@ -118,7 +119,7 @@
 				<div class="profile-avatar-wrap">
 					<div class="profile-avatar">
 						<img
-							src="/images/saksham-anand.jpg"
+							src="{base}/images/saksham-anand.jpg"
 							alt="Advocate Saksham Anand"
 							class="profile-img"
 							class:hidden={!photoLoaded}
@@ -165,7 +166,7 @@
 					<span>Cyber</span>
 				</div>
 
-				<a href="/appointment" class="btn btn-navy" style="width: 100%; margin-top: 1.25rem;">
+				<a href="{base}/appointment" class="btn btn-navy" style="width: 100%; margin-top: 1.25rem;">
 					<span>Reserve Slot</span>
 				</a>
 			</div>
@@ -230,7 +231,7 @@
 		<div class="practice-cards-grid">
 			{#each PRACTICE_AREAS as area}
 				{@const Icon = iconMap[area.iconName] || Scale}
-				<a href="/practice#{area.id}" class="card practice-card">
+				<a href="{base}/practice#{area.id}" class="card practice-card">
 					<div class="p-card-top">
 						<span class="p-num font-heading">{area.num}</span>
 						<div class="p-icon">
@@ -248,7 +249,7 @@
 		</div>
 
 		<div class="text-center" style="margin-top: 3rem;">
-			<a href="/practice" class="btn btn-navy">
+			<a href="{base}/practice" class="btn btn-navy">
 				<span>View Full Practice Breakdown & Remedies</span>
 				<ArrowRight size={16} />
 			</a>
@@ -314,7 +315,7 @@
 		</div>
 
 		<div class="text-center" style="margin-top: 2.5rem;">
-			<a href="/faq" class="arrow-text-link">
+			<a href="{base}/faq" class="arrow-text-link">
 				<span>View all Frequently Asked Questions</span>
 				<ArrowRight size={16} />
 			</a>
@@ -334,11 +335,11 @@
 		</div>
 
 		<div class="cta-banner-buttons">
-			<a href="/appointment" class="btn btn-primary">
+			<a href="{base}/appointment" class="btn btn-primary">
 				<Calendar size={18} />
 				<span>Book ₹1,000 Consultation</span>
 			</a>
-			<a href="/contact" class="btn btn-outline-light">
+			<a href="{base}/contact" class="btn btn-outline-light">
 				<span>Chamber Details & Map</span>
 			</a>
 		</div>

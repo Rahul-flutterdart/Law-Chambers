@@ -1,4 +1,5 @@
 <script lang="ts">
+	import { base } from '#lib';
 	import { Scale, MapPin, Building, Globe, CheckCircle2, Calendar, ArrowRight } from '@lucide/svelte';
 	import { SERVICE_AREAS } from '#lib/data/legalData';
 
@@ -53,7 +54,7 @@
 				</div>
 
 				<div class="service-cta">
-					<a href="/appointment" class="btn btn-outline" style="width: 100%;">
+					<a href="{base}/appointment" class="btn btn-outline" style="width: 100%;">
 						<Calendar size={15} />
 						<span>Consult for this Forum (₹1,000 / 30m)</span>
 					</a>
@@ -73,11 +74,11 @@
 				</p>
 			</div>
 			<div class="callout-actions">
-				<a href="/nri" class="btn btn-navy">
+				<a href="{base}/nri" class="btn btn-navy">
 					<span>NRI Assistance Guide</span>
 					<ArrowRight size={16} />
 				</a>
-				<a href="/appointment" class="btn btn-primary">
+				<a href="{base}/appointment" class="btn btn-primary">
 					<Calendar size={16} />
 					<span>Book Virtual Consult</span>
 				</a>
