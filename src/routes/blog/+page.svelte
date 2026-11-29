@@ -271,4 +271,36 @@
 			align-items: flex-start;
 		}
 	}
+
+	@media (max-width: 640px) {
+		.modal-backdrop {
+			padding: 0.5rem;
+		}
+
+		.modal-card {
+			padding: 1.5rem 1.15rem 1.25rem;
+			max-height: calc(100dvh - 1rem);
+			max-height: calc(100vh - 1rem);
+		}
+
+		.close-btn {
+			top: 1rem;
+			right: 1rem;
+			width: 32px;
+			height: 32px;
+		}
+
+		.modal-header h2 {
+			font-size: 1.35rem;
+		}
+
+		.modal-content {
+			font-size: 0.92rem;
+			line-height: 1.65;
+		}
+
+		.modal-footer .btn {
+			width: 100%;
+		}
+	}
 </style>

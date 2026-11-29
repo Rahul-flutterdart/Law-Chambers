@@ -324,11 +324,12 @@
 
 	@media (max-width: 640px) {
 		.practice-detail-card {
-			padding: 1.5rem;
+			padding: 1.25rem 1rem;
 		}
 
 		.detail-header {
 			flex-direction: column;
+			gap: 1rem;
 		}
 
 		.header-left {
@@ -339,6 +340,11 @@
 		.detail-footer {
 			flex-direction: column;
 			align-items: flex-start;
+			gap: 1rem;
+		}
+
+		.detail-footer .btn {
+			width: 100%;
 		}
 	}
 </style>

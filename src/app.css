@@ -300,8 +300,50 @@ h1, h2, h3, h4, .font-serif {
 }
 
 @media (max-width: 640px) {
+	.wrap {
+		padding-left: 1rem;
+		padding-right: 1rem;
+	}
+
+	.pagehead {
+		padding: 3rem 0 2.25rem;
+	}
+
+	.pagehead h1 {
+		font-size: 1.85rem;
+	}
+
+	.pagehead p {
+		font-size: 0.98rem;
+	}
+
+	.section {
+		padding: 3rem 0;
+	}
+
+	.card {
+		padding: 1.35rem 1.1rem;
+	}
+
 	.grid-2, .grid-3, .grid-4 {
 		grid-template-columns: 1fr;
+		gap: 1.25rem;
+	}
+
+	.btn {
+		padding: 0.75rem 1.25rem;
+		font-size: 0.9rem;
+	}
+}
+
+@media (max-width: 400px) {
+	.wrap {
+		padding-left: 0.75rem;
+		padding-right: 0.75rem;
+	}
+
+	.pagehead h1 {
+		font-size: 1.65rem;
 	}
 }
 

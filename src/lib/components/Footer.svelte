@@ -332,9 +332,18 @@
 			gap: 2rem;
 		}
 
+		.disclaimer-bar {
+			padding: 1rem 0.85rem;
+		}
+
+		.c-item p {
+			word-break: break-word;
+		}
+
 		.copyright-bar {
 			flex-direction: column;
 			align-items: flex-start;
+			gap: 0.75rem;
 		}
 	}
 </style>

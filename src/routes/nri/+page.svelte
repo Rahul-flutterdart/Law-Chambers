@@ -285,4 +285,14 @@
 			gap: 1.5rem;
 		}
 	}
+
+	@media (max-width: 640px) {
+		.pillar-card {
+			padding: 1.25rem 1rem;
+		}
+
+		.p-step {
+			padding: 1.25rem 1rem;
+		}
+	}
 </style>

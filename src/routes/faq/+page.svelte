@@ -252,4 +252,37 @@
 	.text-center {
 		text-align: center;
 	}
+
+	@media (max-width: 640px) {
+		.faq-card {
+			padding: 1.25rem 1rem;
+		}
+
+		.faq-q {
+			flex-direction: column;
+			align-items: flex-start;
+			gap: 0.5rem;
+			font-size: 1rem;
+		}
+
+		.category-tabs {
+			overflow-x: auto;
+			padding-bottom: 0.5rem;
+			-webkit-overflow-scrolling: touch;
+		}
+
+		.cat-tab {
+			flex-shrink: 0;
+			white-space: nowrap;
+		}
+
+		.prompt-buttons {
+			flex-direction: column;
+			width: 100%;
+		}
+
+		.prompt-buttons .btn {
+			width: 100%;
+		}
+	}
 </style>

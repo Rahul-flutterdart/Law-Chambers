@@ -436,7 +436,15 @@
 
 	@media (max-width: 640px) {
 		.form-card, .map-card {
-			padding: 1.75rem 1.25rem;
+			padding: 1.35rem 1.1rem;
+		}
+
+		.success-actions {
+			flex-direction: column;
+		}
+
+		.success-actions .btn {
+			width: 100%;
 		}
 	}
 </style>

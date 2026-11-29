@@ -919,6 +919,29 @@
 	}
 
 	@media (max-width: 640px) {
+		.hero-title {
+			font-size: clamp(1.85rem, 7.5vw, 2.4rem);
+			line-height: 1.18;
+		}
+
+		.hero-desc {
+			font-size: 0.98rem;
+		}
+
+		.hero-cta-group {
+			flex-direction: column;
+			width: 100%;
+			gap: 0.75rem;
+		}
+
+		.hero-cta-group .btn {
+			width: 100%;
+		}
+
+		.profile-card {
+			padding: 1.75rem 1.25rem;
+		}
+
 		.stats-grid {
 			grid-template-columns: 1fr;
 		}
@@ -945,6 +968,17 @@
 		.cta-banner-inner {
 			flex-direction: column;
 			align-items: flex-start;
+			gap: 1.5rem;
+		}
+
+		.cta-banner-buttons {
+			flex-direction: column;
+			width: 100%;
+			gap: 0.75rem;
+		}
+
+		.cta-banner-buttons .btn {
+			width: 100%;
 		}
 	}
 </style>

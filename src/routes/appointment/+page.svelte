@@ -190,4 +190,14 @@
 			gap: 3rem;
 		}
 	}
+
+	@media (max-width: 640px) {
+		.appointment-layout {
+			gap: 2rem;
+		}
+
+		.fee-sidebar-card, .prep-card, .form-opt-card {
+			padding: 1.35rem 1.1rem;
+		}
+	}
 </style>

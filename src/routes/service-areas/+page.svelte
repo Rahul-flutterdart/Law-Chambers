@@ -218,4 +218,18 @@
 			gap: 2rem;
 		}
 	}
+
+	@media (max-width: 640px) {
+		.service-card {
+			padding: 1.35rem 1.1rem;
+		}
+
+		.outstation-callout {
+			padding: 1.5rem 1.15rem;
+		}
+
+		.callout-actions .btn {
+			width: 100%;
+		}
+	}
 </style>

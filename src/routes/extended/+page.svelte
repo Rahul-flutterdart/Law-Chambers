@@ -173,4 +173,14 @@
 			align-items: flex-start;
 		}
 	}
+
+	@media (max-width: 640px) {
+		.extended-card {
+			padding: 1.25rem 1rem;
+		}
+
+		.ext-footer .btn {
+			width: 100%;
+		}
+	}
 </style>

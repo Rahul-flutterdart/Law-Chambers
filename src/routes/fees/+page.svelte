@@ -276,4 +276,26 @@
 			padding: 2rem;
 		}
 	}
+
+	@media (max-width: 640px) {
+		.fee-featured-card {
+			padding: 1.25rem 1rem;
+		}
+
+		.rate-box {
+			padding: 1.75rem 1.25rem;
+		}
+
+		.rate-amount {
+			font-size: 2.6rem;
+		}
+
+		.fee-card {
+			padding: 1.35rem 1.1rem;
+		}
+
+		.ethical-notice {
+			padding: 1.35rem 1.1rem;
+		}
+	}
 </style>

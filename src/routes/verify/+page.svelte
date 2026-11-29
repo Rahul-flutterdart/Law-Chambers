@@ -252,7 +252,7 @@
 
 	@media (max-width: 640px) {
 		.id-card, .warning-card {
-			padding: 1.75rem 1.25rem;
+			padding: 1.35rem 1.1rem;
 		}
 
 		.id-row {
@@ -262,6 +262,12 @@
 
 		.id-val {
 			text-align: left;
+			word-break: break-word;
+		}
+
+		.rule-box {
+			padding: 1rem 0.85rem;
+			gap: 0.75rem;
 		}
 	}
 </style>

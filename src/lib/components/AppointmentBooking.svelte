@@ -600,11 +600,27 @@ END:VCALENDAR`;
 
 	@media (max-width: 640px) {
 		.booking-widget {
-			padding: 1.5rem;
+			padding: 1.25rem 1rem;
+		}
+
+		.booking-header h3 {
+			font-size: 1.45rem;
 		}
 
 		.mode-selector {
 			grid-template-columns: 1fr;
+			gap: 0.6rem;
+		}
+
+		.mode-btn {
+			flex-direction: row;
+			justify-content: flex-start;
+			padding: 0.85rem 1rem;
+			gap: 0.75rem;
+		}
+
+		.summary-card {
+			padding: 1rem;
 		}
 
 		.summary-row {
@@ -614,6 +630,27 @@ END:VCALENDAR`;
 
 		.s-val {
 			text-align: left;
+		}
+
+		.calendar-action-box {
+			padding: 1.25rem 1rem;
+		}
+
+		.cal-buttons {
+			flex-direction: column;
+		}
+
+		.cal-buttons .btn {
+			width: 100%;
+		}
+
+		.action-links {
+			flex-direction: column;
+			gap: 0.75rem;
+		}
+
+		.action-links .btn {
+			width: 100%;
 		}
 	}
 </style>
