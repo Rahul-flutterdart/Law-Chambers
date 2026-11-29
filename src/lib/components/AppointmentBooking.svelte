@@ -41,7 +41,7 @@
 		);
 		const location = encodeURIComponent(
 			mode === 'chamber'
-				? 'Chamber of Adv. Saksham Anand, Patna High Court Vicinity (https://share.google/wIY9FUxdrg3raf9Lx)'
+				? 'Chamber of Advocate Saksham Anand, Patna (https://www.google.com/maps/place/Advocate+Saksham+Anand/@25.6383427,85.0566395,17z/data=!3m1!4b1!4m6!3m5!1s0x39ed5797af367d75:0xec17bd099bf4c2e9!8m2!3d25.6383427!4d85.0566395!16s%2Fg%2F11zzqf600h)'
 				: mode === 'meet'
 				? 'Google Meet Video Call'
 				: 'Telephonic Consultation (+91 7543034594)'

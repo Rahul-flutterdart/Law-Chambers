@@ -53,7 +53,7 @@
 			</div>
 			<div class="id-row">
 				<span class="id-label">Chamber Location:</span>
-				<span class="id-val"><a href="https://share.google/wIY9FUxdrg3raf9Lx" target="_blank" rel="noopener noreferrer">Patna High Court Vicinity, Patna, Bihar — 800001 (Google Pinned ↗)</a></span>
+				<span class="id-val"><a href="https://www.google.com/maps/place/Advocate+Saksham+Anand/@25.6383427,85.0566395,17z/data=!3m1!4b1!4m6!3m5!1s0x39ed5797af367d75:0xec17bd099bf4c2e9!8m2!3d25.6383427!4d85.0566395!16s%2Fg%2F11zzqf600h?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Advocate Saksham Anand, Patna, Bihar (Open on Google Maps ↗)</a></span>
 			</div>
 			<div class="id-row">
 				<span class="id-label">Standard Consultation Fee:</span>

@@ -82,8 +82,8 @@
 		<div class="card contact-tile">
 			<div class="tile-icon"><MapPin size={22} /></div>
 			<h3>Chamber Location</h3>
-			<p class="tile-val"><a href="https://share.google/wIY9FUxdrg3raf9Lx" target="_blank" rel="noopener noreferrer">Patna High Court Vicinity</a></p>
-			<span class="tile-sub">Patna, Bihar — 800001 (Google Pinned)</span>
+			<p class="tile-val"><a href="https://www.google.com/maps/place/Advocate+Saksham+Anand/@25.6383427,85.0566395,17z/data=!3m1!4b1!4m6!3m5!1s0x39ed5797af367d75:0xec17bd099bf4c2e9!8m2!3d25.6383427!4d85.0566395!16s%2Fg%2F11zzqf600h?hl=en&entry=ttu" target="_blank" rel="noopener noreferrer">Advocate Saksham Anand</a></p>
+			<span class="tile-sub">Patna, Bihar (Google Maps Pinned)</span>
 		</div>
 
 		<div class="card contact-tile">
@@ -217,8 +217,8 @@
 			<!-- Google Maps Interactive Embed -->
 			<div class="google-maps-frame">
 				<iframe
-					title="Patna High Court Location"
-					src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3597.8860265691456!2d85.1226768!3d25.6087114!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x39ed583fe4e2dc37%3A0xe543e2e01df37e2!2sPatna%20High%20Court!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+					title="Advocate Saksham Anand Chamber Location"
+					src="https://maps.google.com/maps?q=25.6383427,85.0566395+(Advocate+Saksham+Anand)&t=&z=17&ie=UTF8&iwloc=B&output=embed"
 					width="100%"
 					height="320"
 					style="border:0;"
@@ -231,21 +231,21 @@
 			<div class="map-meta">
 				<div class="meta-row">
 					<MapPin size={16} class="meta-icon" />
-					<span>Patna High Court, Jawaharlal Nehru Marg (Bailey Road), Patna, Bihar — 800001</span>
+					<span>Advocate Saksham Anand, Patna, Bihar (Latitude: 25.6383427, Longitude: 85.0566395)</span>
 				</div>
 				<div class="meta-row">
 					<Scale size={16} class="meta-icon" />
 					<span>Prior appointment required before visiting chambers</span>
 				</div>
 				<a
-					href="https://share.google/wIY9FUxdrg3raf9Lx"
+					href="https://www.google.com/maps/place/Advocate+Saksham+Anand/@25.6383427,85.0566395,17z/data=!3m1!4b1!4m6!3m5!1s0x39ed5797af367d75:0xec17bd099bf4c2e9!8m2!3d25.6383427!4d85.0566395!16s%2Fg%2F11zzqf600h?hl=en&entry=ttu"
 					target="_blank"
 					rel="noopener noreferrer"
 					class="btn btn-navy"
 					style="margin-top: 1rem; width: 100%;"
 				>
 					<ExternalLink size={16} />
-					<span>Open Pinned Google Maps Location</span>
+					<span>Open Directly in Google Maps</span>
 				</a>
 			</div>
 		</div>
